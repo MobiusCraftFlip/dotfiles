@@ -1,2 +1,2 @@
 # dotfiles
-Collection of system configuration files
+Collection of system configuration files and images
