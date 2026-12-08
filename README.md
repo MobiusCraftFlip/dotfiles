@@ -8,4 +8,6 @@ Collection of system configuration files and images
 - git
 - nvm-insall command
 
+
+## A sample wallpaper
 ![dolomites](https://github.com/MobiusCraftFlip/dotfiles/blob/main/wallpapers/dolomites_6.jpg?raw=true)
